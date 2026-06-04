@@ -1,6 +1,13 @@
 {
   "version": "0.2.0",
   "configurations": [
+    
+    {
+      "name": "C#: <project-name> Debug",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/<relative-path-to-project-folder><project-name>.csproj"
+    },
     {
       // Use IntelliSense to find out which attributes exist for C# debugging
       // Use hover for the description of the existing attributes
@@ -10,7 +17,7 @@
       "request": "launch",
       "preLaunchTask": "build",
       // If you have changed target frameworks, make sure to update the program path.
-      "program": "${workspaceFolder}/bin/Debug/net6.0/BlazingPizza.dll",
+      "program": "${workspaceFolder}/bin/Debug/net9.0/BlazingPizza.dll",
       "args": [],
       "cwd": "${workspaceFolder}",
       "stopAtEntry": false,
